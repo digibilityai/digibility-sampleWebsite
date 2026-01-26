@@ -1,0 +1,52 @@
+{
+  "categories": [
+    {
+      "name": "Setup Time",
+      "DIY": { "status": "cross", "text": "Weeks of learning" },
+      "Freelancer": { "status": "cross", "text": "Days to onboard" },
+      "Agency": { "status": "cross", "text": "Weeks of kickoff meetings" },
+      "ToolStack": { "status": "partial", "text": "Hours per tool" },
+      "Digibility": { "status": "check", "text": "24 hours to first post" }
+    },
+    {
+      "name": "Monthly Cost",
+      "DIY": { "status": "partial", "text": "$0 (your time)" },
+      "Freelancer": { "status": "cross", "text": "$1,500–$3,000" },
+      "Agency": { "status": "cross", "text": "$5,000–$15,000+" },
+      "ToolStack": { "status": "cross", "text": "$400–$800 across tools" },
+      "Digibility": { "status": "check", "text": "$199–$599" }
+    },
+    {
+      "name": "Content Quality",
+      "DIY": { "status": "cross", "text": "Inconsistent" },
+      "Freelancer": { "status": "partial", "text": "Depends on hire" },
+      "Agency": { "status": "check", "text": "Professional" },
+      "ToolStack": { "status": "cross", "text": "No creation, just scheduling" },
+      "Digibility": { "status": "check", "text": "AI + human-reviewed" }
+    },
+    {
+      "name": "Platforms Covered",
+      "DIY": { "status": "partial", "text": "Wherever you post" },
+      "Freelancer": { "status": "partial", "text": "1–2 platforms" },
+      "Agency": { "status": "check", "text": "Multi-platform" },
+      "ToolStack": { "status": "partial", "text": "Fragmented" },
+      "Digibility": { "status": "check", "text": "All major platforms" }
+    },
+    {
+      "name": "Analytics & Optimization",
+      "DIY": { "status": "cross", "text": "Manual tracking" },
+      "Freelancer": { "status": "partial", "text": "Basic reports" },
+      "Agency": { "status": "check", "text": "Custom dashboards" },
+      "ToolStack": { "status": "partial", "text": "Disconnected metrics" },
+      "Digibility": { "status": "check", "text": "Unified dashboard" }
+    },
+    {
+      "name": "Control & Approval",
+      "DIY": { "status": "check", "text": "Full control" },
+      "Freelancer": { "status": "partial", "text": "Depends on workflow" },
+      "Agency": { "status": "cross", "text": "Slow approval cycles" },
+      "ToolStack": { "status": "check", "text": "Manual control" },
+      "Digibility": { "status": "check", "text": "You approve everything" }
+    }
+  ]
+}
