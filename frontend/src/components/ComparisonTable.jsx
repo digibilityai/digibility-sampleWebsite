@@ -99,6 +99,16 @@ export const ComparisonTable = () => {
             </tbody>
           </table>
         </div>
+        
+        <div className="text-center mt-8">
+          <a 
+            href="/comparison" 
+            className="btn-secondary inline-flex"
+            data-testid="see-full-comparison-link"
+          >
+            See Full Comparison
+          </a>
+        </div>
       </div>
     </section>
   );
