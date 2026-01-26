@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "How quickly can I get my first post live?",
+    "answer": "Most users see their first AI-generated post within 24 hours of signup. You connect your accounts via OAuth (no passwords needed), answer a few brand questions, and our AI starts creating. You review and approve before anything goes live."
+  },
+  {
+    "id": 2,
+    "question": "Do I have to approve every post?",
+    "answer": "Yes, unless you opt into auto-publish (available after 30 days of consistent approvals). We believe in human oversight—AI creates, you control. You can approve from our dashboard, email, or mobile app."
+  },
+  {
+    "id": 3,
+    "question": "Which platforms do you support?",
+    "answer": "We support Facebook, Instagram, Twitter/X, LinkedIn, TikTok, and Pinterest. YouTube and Google Business Profile are in beta. We add new platforms based on user demand."
+  },
+  {
+    "id": 4,
+    "question": "Can I cancel anytime?",
+    "answer": "Absolutely. No contracts, no cancellation fees. You own all content created during your subscription. If you cancel, you can export your content calendar and analytics before your account closes."
+  },
+  {
+    "id": 5,
+    "question": "What if I don't like the AI-generated content?",
+    "answer": "You can reject any post and provide feedback. Our AI learns your preferences over time. You can also edit posts directly in the dashboard or request a specific angle/tone. Most users see quality improve significantly within the first two weeks."
+  },
+  {
+    "id": 6,
+    "question": "How does pricing work?",
+    "answer": "We have three tiers: Starter ($199/mo for 1–2 platforms), Growth ($399/mo for 3–5 platforms), and Scale ($599/mo for all platforms + advanced features). All plans include unlimited post generation, analytics, and human review workflows. Enterprise pricing available for agencies and larger teams."
+  },
+  {
+    "id": 7,
+    "question": "Is my data secure? Do you store my passwords?",
+    "answer": "We use OAuth for all platform connections—we never see or store your passwords. Data is encrypted at rest and in transit. We're SOC 2 Type II compliant and GDPR-ready. See our Security & Compliance section for details."
+  },
+  {
+    "id": 8,
+    "question": "Can I bring my own brand assets (logos, colors, voice)?",
+    "answer": "Yes! During onboarding, you upload your brand kit: logos, color palette, tone of voice, and any style guidelines. Our AI uses these to generate on-brand content. You can update your brand kit anytime."
+  }
+]
