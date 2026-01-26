@@ -6,6 +6,8 @@ import { RoadmapPage } from "@/pages/RoadmapPage";
 import { PricingPage } from "@/pages/PricingPage";
 import { AboutPage } from "@/pages/AboutPage";
 import { FAQPage } from "@/pages/FAQPage";
+import { BlogPage } from "@/pages/BlogPage";
+import { ContactPage } from "@/pages/ContactPage";
 import { HashtagGenerator } from "@/pages/HashtagGenerator";
 import { 
   ContentCalendar, 
@@ -54,6 +56,8 @@ function App() {
         <Route path="/pricing" element={<PricingPage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/faq" element={<FAQPage />} />
+        <Route path="/blog" element={<BlogPage />} />
+        <Route path="/contact" element={<ContactPage />} />
         
         <Route path="/tools/hashtag-generator" element={<HashtagGenerator />} />
         <Route path="/tools/content-calendar" element={<ContentCalendar />} />
