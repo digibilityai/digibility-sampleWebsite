@@ -160,8 +160,7 @@ export const CommonGatingForm = ({ onUnlock, toolName }) => {
           {isBanned && (
             <div className="p-4 bg-red-50 border-2 border-red-200 rounded-lg">
               <p className="text-sm text-red-700 font-medium">
-                We do not serve businesses in this industry. Please review our{' '}
-                <a href="/legal/acceptable-use" className="underline">Acceptable Use Policy</a>.
+                We cannot support this category.
               </p>
             </div>
           )}
