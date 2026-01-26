@@ -1,6 +1,8 @@
 import "@/App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Homepage } from "@/pages/Homepage";
+import { FeaturesPage } from "@/pages/FeaturesPage";
+import { RoadmapPage } from "@/pages/RoadmapPage";
 import { HashtagGenerator } from "@/pages/HashtagGenerator";
 import { 
   ContentCalendar, 
@@ -44,6 +46,8 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Homepage />} />
+        <Route path="/features" element={<FeaturesPage />} />
+        <Route path="/roadmap" element={<RoadmapPage />} />
         
         <Route path="/tools/hashtag-generator" element={<HashtagGenerator />} />
         <Route path="/tools/content-calendar" element={<ContentCalendar />} />
