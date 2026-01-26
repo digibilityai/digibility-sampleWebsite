@@ -15,7 +15,7 @@ export const ComparisonTable = () => {
   if (!comparisonData) {
     return (
       <div className="py-20 flex justify-center" data-testid="comparison-loading">
-        <div className="digi-loader"></div>
+        <DigiLoader size={48} />
       </div>
     );
   }
