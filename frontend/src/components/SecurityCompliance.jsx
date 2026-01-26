@@ -6,26 +6,26 @@ export const SecurityCompliance = () => {
     {
       id: 1,
       icon: Shield,
-      title: 'SOC 2 Type II Compliant',
-      description: 'Independently audited security controls and processes'
+      title: 'OAuth Only',
+      description: 'We never see or store your passwords—secure OAuth connections only'
     },
     {
       id: 2,
       icon: Lock,
-      title: 'End-to-End Encryption',
-      description: 'All data encrypted at rest and in transit with AES-256'
+      title: 'Encryption',
+      description: 'All data encrypted in transit and at rest with industry standards'
     },
     {
       id: 3,
       icon: FileCheck,
-      title: 'GDPR & CCPA Ready',
-      description: 'Full compliance with global privacy regulations'
+      title: 'Role-Based Access',
+      description: 'Control who sees what with granular permission settings'
     },
     {
       id: 4,
       icon: Server,
-      title: 'No Password Storage',
-      description: 'OAuth-only connections—we never see your credentials'
+      title: 'Export/Delete on Request',
+      description: 'Your data, your control—export or delete anytime'
     }
   ];
 
