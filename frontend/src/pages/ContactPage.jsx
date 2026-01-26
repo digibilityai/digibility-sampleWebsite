@@ -42,21 +42,25 @@ export const ContactPage = () => {
 
   const industries = [
     { value: '', label: 'Select industry' },
-    { value: 'saas', label: 'SaaS/Software' },
+    { value: 'technology', label: 'Technology' },
+    { value: 'saas', label: 'SaaS' },
     { value: 'ecommerce', label: 'E-commerce' },
-    { value: 'agency', label: 'Marketing Agency' },
-    { value: 'consulting', label: 'Consulting' },
+    { value: 'local-services', label: 'Local Services' },
     { value: 'healthcare', label: 'Healthcare' },
     { value: 'education', label: 'Education' },
-    { value: 'finance', label: 'Finance/Fintech' },
     { value: 'realestate', label: 'Real Estate' },
-    { value: 'hospitality', label: 'Hospitality/Food' },
-    { value: 'retail', label: 'Retail' },
+    { value: 'finance', label: 'Finance' },
+    { value: 'hospitality', label: 'Hospitality' },
     { value: 'manufacturing', label: 'Manufacturing' },
-    { value: 'crypto', label: 'Crypto/Web3', banned: true },
-    { value: 'gambling', label: 'Gambling/Betting', banned: true },
+    { value: 'media', label: 'Media' },
+    { value: 'nonprofit', label: 'Nonprofit' },
+    { value: 'other', label: 'Other' },
     { value: 'adult', label: 'Adult Content', banned: true },
-    { value: 'other', label: 'Other' }
+    { value: 'gambling', label: 'Gambling', banned: true },
+    { value: 'arms', label: 'Arms/Weapons', banned: true },
+    { value: 'drugs', label: 'Recreational Drugs', banned: true },
+    { value: 'counterfeits', label: 'Counterfeits', banned: true },
+    { value: 'hate', label: 'Hate/Extremism', banned: true }
   ];
 
   const currentManagementOptions = [
