@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Check, X, Minus } from 'lucide-react';
+import { DigiLoader } from './DigiLoader';
 
 export const ComparisonTable = () => {
   const [comparisonData, setComparisonData] = useState(null);
