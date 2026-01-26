@@ -1,0 +1,43 @@
+.digi-loader {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loader-svg {
+  animation: float 2s ease-in-out infinite;
+}
+
+.checkmark-path {
+  stroke-dasharray: 60;
+  stroke-dashoffset: 60;
+  animation: draw 2s ease-in-out infinite;
+}
+
+@keyframes draw {
+  0%, 20% {
+    stroke-dashoffset: 60;
+  }
+  50%, 80% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -60;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-8px) scale(1.05);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader-svg,
+  .checkmark-path {
+    animation: none;
+  }
+}
