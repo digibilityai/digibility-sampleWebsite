@@ -368,8 +368,7 @@ export const ContactPage = () => {
               {isBannedIndustry && (
                 <div className="mt-6 p-4 bg-red-50 border-2 border-red-200 rounded-lg" data-testid="banned-industry-notice">
                   <p className="text-sm text-red-700 font-medium">
-                    We do not currently serve businesses in this industry. Please review our{' '}
-                    <a href="/legal/acceptable-use" className="underline">Acceptable Use Policy</a> for more information.
+                    We cannot support this category.
                   </p>
                 </div>
               )}
