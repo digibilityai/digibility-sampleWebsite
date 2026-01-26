@@ -8,28 +8,32 @@ export const ModulesBand = () => {
       title: 'Social Media',
       icon: Radio,
       status: 'live',
-      description: 'AI-generated posts across all platforms with approval workflow'
+      description: 'AI-generated posts across all platforms with approval workflow',
+      link: '/features#social'
     },
     {
       id: 2,
       title: 'SEO Content',
       icon: TrendingUp,
       status: 'next',
-      description: 'Blog posts and landing pages optimized for search'
+      description: 'Blog posts and landing pages optimized for search',
+      link: '/roadmap'
     },
     {
       id: 3,
       title: 'Email Campaigns',
       icon: Mail,
       status: 'next',
-      description: 'Automated email sequences with personalization'
+      description: 'Automated email sequences with personalization',
+      link: '/roadmap'
     },
     {
       id: 4,
       title: 'Ad Management',
       icon: Target,
       status: 'next',
-      description: 'Cross-platform ad creation and optimization'
+      description: 'Cross-platform ad creation and optimization',
+      link: '/roadmap'
     }
   ];
 
@@ -52,12 +56,8 @@ export const ModulesBand = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {modules.map((module, index) => {
             const IconComponent = module.icon;
-            return (
-              <div 
-                key={module.id} 
-                className={`module-tile ${module.status} card-stagger`}
-                data-testid={`module-tile-${module.title.toLowerCase().replace(/\s+/g, '-')}`}
-              >
+            const TileContent = (
+              <>
                 <div className="flex items-start justify-between mb-4">
                   <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#6D5CEB] to-[#2DA4EF] flex items-center justify-center">
                     <IconComponent className="w-6 h-6 text-white" aria-hidden="true" />
@@ -78,7 +78,27 @@ export const ModulesBand = () => {
                 <p className="text-sm text-[#64748b]">
                   {module.description}
                 </p>
-              </div>
+              </>
+            );
+
+            return module.status === 'live' ? (
+              <a
+                key={module.id}
+                href={module.link}
+                className={`module-tile ${module.status} card-stagger block`}
+                data-testid={`module-tile-${module.title.toLowerCase().replace(/\s+/g, '-')}`}
+              >
+                {TileContent}
+              </a>
+            ) : (
+              <a
+                key={module.id}
+                href={module.link}
+                className={`module-tile ${module.status} card-stagger block`}
+                data-testid={`module-tile-${module.title.toLowerCase().replace(/\s+/g, '-')}`}
+              >
+                {TileContent}
+              </a>
             );
           })}
         </div>
