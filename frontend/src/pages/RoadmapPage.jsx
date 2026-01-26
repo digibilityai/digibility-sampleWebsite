@@ -1,38 +1,83 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
-import { CheckCircle, Clock, Sparkles } from 'lucide-react';
+import { CheckCircle, Clock, Sparkles, X } from 'lucide-react';
 
 export const RoadmapPage = () => {
-  const roadmap = [
+  const [showEmailModal, setShowEmailModal] = useState(false);
+  const [email, setEmail] = useState('');
+  const [isSubmitted, setIsSubmitted] = useState(false);
+
+  const handleEmailSubmit = (e) => {
+    e.preventDefault();
+    // In a real app, this would send to backend
+    console.log('Email submitted:', email);
+    setIsSubmitted(true);
+    setTimeout(() => {
+      setShowEmailModal(false);
+      setIsSubmitted(false);
+      setEmail('');
+    }, 2000);
+  };
+
+  const timeline = [
     {
-      quarter: 'Q1 2025',
+      period: 'Now (Live)',
       status: 'live',
-      modules: [
-        { name: 'Social Media', description: 'Instagram, Facebook, LinkedIn, Twitter/X, TikTok, Google Business Profile' }
+      title: 'Social Media',
+      features: [
+        '30-day content calendar',
+        'AI drafts + human review workflow',
+        'Best-time posting scheduler',
+        'Post-level ROI tracking',
+        'Instagram, Facebook, LinkedIn, Twitter/X, TikTok, GBP'
       ]
     },
     {
-      quarter: 'Q2 2025',
+      period: 'Q1 2026',
       status: 'next',
-      modules: [
-        { name: 'SEO Content', description: 'Blog posts, landing pages, keyword optimization, SERP tracking' }
+      title: 'SEO (Alpha)',
+      features: [
+        'Full site technical scan',
+        'Quick wins report with priority ranking',
+        'Keyword research & content plan',
+        'Google Search Console sync',
+        'On-page optimization suggestions'
       ]
     },
     {
-      quarter: 'Q3 2025',
+      period: 'Q2 2026',
       status: 'planned',
-      modules: [
-        { name: 'Email Campaigns', description: 'Automated sequences, segmentation, A/B testing, analytics' }
+      title: 'Email (Beta)',
+      features: [
+        'Brand-voice newsletter generation',
+        'Send-time optimization per subscriber',
+        'UTM tracking for every link',
+        'Segment-based automation',
+        'ESP integrations (Mailchimp, SendGrid, etc.)'
       ]
     },
     {
-      quarter: 'Q4 2025',
+      period: 'Q2–Q3 2026',
       status: 'planned',
-      modules: [
-        { name: 'Ad Management', description: 'Facebook Ads, Google Ads, LinkedIn Ads—unified dashboard' }
+      title: 'Ads (Beta)',
+      features: [
+        'Auto-boost top-performing posts',
+        'Dynamic ad variants from winners',
+        'Basic audience targeting',
+        'Cross-platform budget allocation',
+        'ROAS tracking & optimization'
       ]
     }
+  ];
+
+  const additionalFeatures = [
+    'YouTube publishing',
+    'Analytics+ (deeper insights)',
+    'Approvals 2.0 (enhanced workflow)',
+    'Mobile app (iOS & Android)',
+    'Shopify connector',
+    'WooCommerce connector'
   ];
 
   return (
@@ -41,26 +86,35 @@ export const RoadmapPage = () => {
       
       <main className="min-h-screen bg-[#F8FAFF] py-20">
         <div className="max-w-5xl mx-auto px-6">
+          {/* Hero */}
           <div className="text-center mb-16">
             <h1 
               className="text-4xl sm:text-5xl font-bold mb-6 text-[#4E5674]"
               style={{ fontFamily: 'Unbounded, sans-serif' }}
               data-testid="roadmap-heading"
             >
-              Product Roadmap
+              What's Next
             </h1>
             <p className="text-base sm:text-lg text-[#64748b] max-w-2xl mx-auto">
-              We're building the all-in-one marketing platform. Here's what's live and what's coming.
+              Social is live today. Next up: <span className="font-semibold text-[#6D5CEB]">SEO → Email → Ads</span>.
             </p>
           </div>
 
-          <div className="space-y-8">
-            {roadmap.map((item, index) => (
+          {/* Timeline */}
+          <div className="space-y-8 mb-16">
+            {timeline.map((item, index) => (
               <div 
                 key={index}
-                className="bg-white rounded-2xl p-8 shadow-md"
+                className="bg-white rounded-2xl p-8 shadow-md relative overflow-hidden"
                 data-testid={`roadmap-item-${index}`}
               >
+                {item.status === 'live' && (
+                  <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-green-500 to-green-600"></div>
+                )}
+                {item.status === 'next' && (
+                  <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#6D5CEB] to-[#2DA4EF]"></div>
+                )}
+                
                 <div className="flex items-start gap-6">
                   <div className="flex-shrink-0">
                     {item.status === 'live' ? (
@@ -79,13 +133,10 @@ export const RoadmapPage = () => {
                   </div>
                   
                   <div className="flex-1">
-                    <div className="flex items-center gap-3 mb-2">
-                      <h3 
-                        className="text-xl font-bold text-[#4E5674]"
-                        style={{ fontFamily: 'Unbounded, sans-serif' }}
-                      >
-                        {item.quarter}
-                      </h3>
+                    <div className="flex flex-wrap items-center gap-3 mb-3">
+                      <span className="text-sm font-bold text-[#64748b] uppercase tracking-wide">
+                        {item.period}
+                      </span>
                       {item.status === 'live' && (
                         <span className="px-3 py-1 text-xs font-semibold bg-green-100 text-green-700 rounded-full">
                           Live Now
@@ -98,44 +149,149 @@ export const RoadmapPage = () => {
                       )}
                       {item.status === 'planned' && (
                         <span className="px-3 py-1 text-xs font-semibold bg-gray-100 text-gray-600 rounded-full">
-                          Planned
+                          Coming Soon
                         </span>
                       )}
                     </div>
                     
-                    {item.modules.map((module, idx) => (
-                      <div key={idx} className="mt-4">
-                        <h4 className="text-lg font-semibold text-[#4E5674] mb-1">
-                          {module.name}
-                        </h4>
-                        <p className="text-sm text-[#64748b]">
-                          {module.description}
-                        </p>
-                      </div>
-                    ))}
+                    <h3 
+                      className="text-2xl font-bold text-[#4E5674] mb-4"
+                      style={{ fontFamily: 'Unbounded, sans-serif' }}
+                    >
+                      {item.title}
+                    </h3>
+                    
+                    <ul className="space-y-2">
+                      {item.features.map((feature, idx) => (
+                        <li key={idx} className="flex items-start gap-2 text-sm text-[#64748b]">
+                          <span className="text-[#6D5CEB] mt-1">•</span>
+                          <span>{feature}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
               </div>
             ))}
           </div>
 
-          <div className="mt-16 bg-white rounded-2xl p-8 text-center border-2 border-[#6D5CEB]/20">
+          {/* Additional Features */}
+          <div className="bg-white rounded-2xl p-8 shadow-md mb-16">
             <h3 
-              className="text-2xl font-bold mb-3 text-[#4E5674]"
+              className="text-xl font-bold mb-4 text-[#4E5674]"
               style={{ fontFamily: 'Unbounded, sans-serif' }}
             >
-              Lock In Your Pricing
+              Also in 2026
             </h3>
-            <p className="text-base text-[#64748b] mb-6 max-w-2xl mx-auto">
-              Start now and get early access to new modules as they launch—at your current pricing. 
-              No surprise increases.
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+              {additionalFeatures.map((feature, idx) => (
+                <div 
+                  key={idx}
+                  className="flex items-center gap-2 text-sm text-[#64748b] bg-[#F8FAFF] p-3 rounded-lg"
+                >
+                  <CheckCircle className="w-4 h-4 text-[#6D5CEB] flex-shrink-0" aria-hidden="true" />
+                  <span>{feature}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* CTA */}
+          <div className="bg-gradient-to-br from-[#6D5CEB] to-[#2DA4EF] rounded-2xl p-8 text-center text-white">
+            <h3 
+              className="text-2xl font-bold mb-3"
+              style={{ fontFamily: 'Unbounded, sans-serif' }}
+            >
+              Stay in the Loop
+            </h3>
+            <p className="text-base mb-6 opacity-95 max-w-xl mx-auto">
+              Get early access notifications and exclusive updates on new features before they launch.
             </p>
-            <button className="btn-primary">
-              Start Free Trial
+            <button 
+              onClick={() => setShowEmailModal(true)}
+              className="bg-white text-[#6D5CEB] px-8 py-3 rounded-full font-semibold hover:shadow-2xl transition-all"
+              data-testid="get-updates-button"
+            >
+              Get Updates
             </button>
           </div>
         </div>
       </main>
+
+      {/* Email Capture Modal */}
+      {showEmailModal && (
+        <div 
+          className="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-6"
+          onClick={() => setShowEmailModal(false)}
+          data-testid="email-modal"
+        >
+          <div 
+            className="bg-white rounded-2xl p-8 max-w-md w-full relative"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              onClick={() => setShowEmailModal(false)}
+              className="absolute top-4 right-4 text-[#64748b] hover:text-[#4E5674]"
+              aria-label="Close modal"
+            >
+              <X className="w-6 h-6" />
+            </button>
+            
+            {!isSubmitted ? (
+              <>
+                <h3 
+                  className="text-2xl font-bold mb-3 text-[#4E5674]"
+                  style={{ fontFamily: 'Unbounded, sans-serif' }}
+                >
+                  Get Roadmap Updates
+                </h3>
+                <p className="text-sm text-[#64748b] mb-6">
+                  Be the first to know when new features launch. No spam, just product updates.
+                </p>
+                
+                <form onSubmit={handleEmailSubmit}>
+                  <input
+                    type="email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    placeholder="your@email.com"
+                    required
+                    className="form-input mb-4"
+                    data-testid="email-input"
+                  />
+                  
+                  <button
+                    type="submit"
+                    className="btn-primary w-full justify-center"
+                    data-testid="submit-email-button"
+                  >
+                    Subscribe to Updates
+                  </button>
+                  
+                  <p className="text-xs text-[#64748b] text-center mt-4">
+                    Unsubscribe anytime. We respect your inbox.
+                  </p>
+                </form>
+              </>
+            ) : (
+              <div className="text-center py-8">
+                <div className="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-4">
+                  <CheckCircle className="w-8 h-8 text-green-600" />
+                </div>
+                <h3 
+                  className="text-xl font-bold mb-2 text-[#4E5674]"
+                  style={{ fontFamily: 'Unbounded, sans-serif' }}
+                >
+                  You're subscribed!
+                </h3>
+                <p className="text-sm text-[#64748b]">
+                  We'll keep you updated on new launches.
+                </p>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
       
       <Footer />
     </div>
