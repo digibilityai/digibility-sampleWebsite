@@ -6,38 +6,38 @@ export const ProductTour = () => {
     {
       id: 1,
       icon: Link2,
-      title: 'Connect Accounts',
-      description: 'Link your social platforms via OAuth in 60 seconds. No passwords stored.'
+      title: 'Connect & Scan',
+      description: 'Add site + socials; brand + competition analysis runs.'
     },
     {
       id: 2,
-      icon: Zap,
-      title: 'AI Generates Content',
-      description: 'Our AI creates posts tailored to your brand voice, industry, and audience.'
+      icon: Calendar,
+      title: 'Calendar in Minutes',
+      description: '30-day plan by platform.'
     },
     {
       id: 3,
       icon: CheckCircle,
-      title: 'You Review & Approve',
-      description: 'Every post comes to you for approval. Edit, reject, or approve with one click.'
+      title: 'Drafts You Approve',
+      description: 'On-brand statics, carousels, reels; human-checked.'
     },
     {
       id: 4,
-      icon: Calendar,
-      title: 'Auto-Schedule',
-      description: 'Approved posts go live at optimal times across all your platforms.'
+      icon: Zap,
+      title: 'Best-Time Scheduling',
+      description: 'Per platform windows.'
     },
     {
       id: 5,
-      icon: Bell,
-      title: 'Engage & Respond',
-      description: 'Get notified of comments and messages. Respond from one unified inbox.'
+      icon: BarChart3,
+      title: 'ROI You Can See',
+      description: 'UTMs by post, repeat what works.'
     },
     {
       id: 6,
-      icon: BarChart3,
-      title: 'Track Performance',
-      description: 'See what is working with unified analytics across all channels.'
+      icon: Bell,
+      title: 'Learn & Update',
+      description: 'Wins feed next month\'s strategy.'
     }
   ];
 
