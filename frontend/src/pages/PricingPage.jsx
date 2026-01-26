@@ -96,7 +96,7 @@ export const PricingPage = () => {
     },
     {
       question: 'What happens after my trial ends?',
-      answer: 'After 14 days, you'll be prompted to choose a paid plan. No auto-charge during trial. All your content and data remain accessible when you upgrade.'
+      answer: 'After 14 days, you will be prompted to choose a paid plan. No auto-charge during trial. All your content and data remain accessible when you upgrade.'
     }
   ];
 
