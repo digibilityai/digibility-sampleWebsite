@@ -8,21 +8,16 @@ import { AboutPage } from "@/pages/AboutPage";
 import { FAQPage } from "@/pages/FAQPage";
 import { BlogPage } from "@/pages/BlogPage";
 import { ContactPage } from "@/pages/ContactPage";
-import { HashtagGenerator } from "@/pages/HashtagGenerator";
-import { 
-  ContentCalendar, 
-  CaptionWriter, 
-  ImageResizer, 
-  VideoTrimmer, 
-  EngagementCalculator, 
-  AIPostGenerator 
-} from "@/pages/ToolPages";
-import {
-  BestTimeDemo,
-  UTMBuilder,
-  HookGenerator,
-  PostIdeas
-} from "@/pages/AdditionalTools";
+
+// New Functional Tools
+import { CaptionGeneratorTool } from "@/pages/tools/CaptionGeneratorTool";
+import { HashtagGeneratorTool } from "@/pages/tools/HashtagGeneratorTool";
+import { BestTimeDemoTool } from "@/pages/tools/BestTimeDemoTool";
+import { UTMBuilderTool } from "@/pages/tools/UTMBuilderTool";
+import { HookHeadlineTool } from "@/pages/tools/HookHeadlineTool";
+import { PostIdeasFromURLTool } from "@/pages/tools/PostIdeasFromURLTool";
+import { CalendarTemplateTool } from "@/pages/tools/CalendarTemplateTool";
+
 import { 
   PrivacyPolicy, 
   TermsOfService, 
@@ -59,18 +54,16 @@ function App() {
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/contact" element={<ContactPage />} />
         
-        <Route path="/tools/hashtag-generator" element={<HashtagGenerator />} />
-        <Route path="/tools/content-calendar" element={<ContentCalendar />} />
-        <Route path="/tools/caption-writer" element={<CaptionWriter />} />
-        <Route path="/tools/image-resizer" element={<ImageResizer />} />
-        <Route path="/tools/video-trimmer" element={<VideoTrimmer />} />
-        <Route path="/tools/engagement-calculator" element={<EngagementCalculator />} />
-        <Route path="/tools/ai-post-generator" element={<AIPostGenerator />} />
-        <Route path="/tools/best-time-demo" element={<BestTimeDemo />} />
-        <Route path="/tools/utm-builder" element={<UTMBuilder />} />
-        <Route path="/tools/hook-generator" element={<HookGenerator />} />
-        <Route path="/tools/post-ideas" element={<PostIdeas />} />
+        {/* Functional Free Tools */}
+        <Route path="/tools/caption-generator" element={<CaptionGeneratorTool />} />
+        <Route path="/tools/hashtag-generator" element={<HashtagGeneratorTool />} />
+        <Route path="/tools/best-time-demo" element={<BestTimeDemoTool />} />
+        <Route path="/tools/utm-builder" element={<UTMBuilderTool />} />
+        <Route path="/tools/hook-headline" element={<HookHeadlineTool />} />
+        <Route path="/tools/post-ideas-from-url" element={<PostIdeasFromURLTool />} />
+        <Route path="/tools/calendar-template" element={<CalendarTemplateTool />} />
         
+        {/* Legal Pages */}
         <Route path="/legal/privacy" element={<PrivacyPolicy />} />
         <Route path="/legal/terms" element={<TermsOfService />} />
         <Route path="/legal/acceptable-use" element={<AcceptableUse />} />
