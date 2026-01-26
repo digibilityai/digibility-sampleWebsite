@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import { Header } from '../components/Header';
-import { Footer } from '../components/Footer';
-import { CommonGatingForm } from '../components/CommonGatingForm';
+import { Header } from '../../components/Header';
+import { Footer } from '../../components/Footer';
+import { CommonGatingForm } from '../../components/CommonGatingForm';
 import { FileText, Copy, Check } from 'lucide-react';
 
 export const CaptionGeneratorTool = () => {
