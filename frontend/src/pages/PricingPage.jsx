@@ -84,11 +84,11 @@ export const PricingPage = () => {
   const faqs = [
     {
       question: 'How does billing work?',
-      answer: 'You're billed monthly or annually (save 20% with annual). Payment via credit card, UPI, or bank transfer. All plans auto-renew unless canceled.'
+      answer: 'You are billed monthly or annually (save 20% with annual). Payment via credit card, UPI, or bank transfer. All plans auto-renew unless canceled.'
     },
     {
       question: 'Can I cancel anytime?',
-      answer: 'Yes. No contracts, no cancellation fees. You can cancel from your dashboard anytime. You'll retain access until the end of your billing period.'
+      answer: 'Yes. No contracts, no cancellation fees. You can cancel from your dashboard anytime. You will retain access until the end of your billing period.'
     },
     {
       question: 'Do you provide invoices with GST?',
