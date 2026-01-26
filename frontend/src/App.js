@@ -10,6 +10,12 @@ import {
   EngagementCalculator, 
   AIPostGenerator 
 } from "@/pages/ToolPages";
+import {
+  BestTimeDemo,
+  UTMBuilder,
+  HookGenerator,
+  PostIdeas
+} from "@/pages/AdditionalTools";
 import { 
   PrivacyPolicy, 
   TermsOfService, 
@@ -46,6 +52,10 @@ function App() {
         <Route path="/tools/video-trimmer" element={<VideoTrimmer />} />
         <Route path="/tools/engagement-calculator" element={<EngagementCalculator />} />
         <Route path="/tools/ai-post-generator" element={<AIPostGenerator />} />
+        <Route path="/tools/best-time-demo" element={<BestTimeDemo />} />
+        <Route path="/tools/utm-builder" element={<UTMBuilder />} />
+        <Route path="/tools/hook-generator" element={<HookGenerator />} />
+        <Route path="/tools/post-ideas" element={<PostIdeas />} />
         
         <Route path="/legal/privacy" element={<PrivacyPolicy />} />
         <Route path="/legal/terms" element={<TermsOfService />} />
