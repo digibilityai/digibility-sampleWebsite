@@ -5,9 +5,7 @@
     "icon": "User",
     "description": "You're building a startup and wearing all the hats. Marketing can't be a full-time job.",
     "outcomes": [
-      "First post live in 24 hours",
-      "Consistent presence without the time sink",
-      "Professional brand voice from day one"
+      "<1 hr/week, stay visible, see leads grow."
     ]
   },
   {
@@ -16,20 +14,16 @@
     "icon": "Users",
     "description": "Your team is lean and focused on product. Marketing is essential but no one owns it full-time.",
     "outcomes": [
-      "Replace 5–8 disconnected tools",
-      "Cut marketing overhead by 60%",
-      "Scale content without headcount"
+      "2–3× output, one workflow, clear ROI."
     ]
   },
   {
     "id": 3,
-    "title": "SMB Replacing Agency",
+    "title": "SMBs Replacing Agency",
     "icon": "Building2",
     "description": "You've paid $5K–$15K/month for an agency. Results are fine, but cost and control are pain points.",
     "outcomes": [
-      "Save $4K–$13K per month",
-      "Keep creative control in-house",
-      "Faster iteration, no approval bottlenecks"
+      "60–75% cost cut, full control."
     ]
   },
   {
@@ -38,9 +32,7 @@
     "icon": "Store",
     "description": "You run a local shop, restaurant, or D2C brand. Social media drives foot traffic and sales, but it's overwhelming.",
     "outcomes": [
-      "Automated posting during business hours",
-      "Community engagement tools",
-      "ROI tracking tied to revenue"
+      "On-time IG + GBP, simple reporting."
     ]
   }
 ]
