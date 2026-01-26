@@ -6,52 +6,52 @@ export const FreeToolsTeaser = () => {
   const tools = [
     {
       id: 1,
-      name: 'Hashtag Generator',
-      icon: Hash,
-      description: 'Generate trending hashtags for any topic or industry',
-      path: '/tools/hashtag-generator'
-    },
-    {
-      id: 2,
-      name: 'Content Calendar',
-      icon: TrendingUp,
-      description: 'Plan your content with our free monthly calendar template',
-      path: '/tools/content-calendar'
-    },
-    {
-      id: 3,
       name: 'Caption Writer',
       icon: FileText,
       description: 'AI-powered captions for Instagram, Facebook, and LinkedIn',
       path: '/tools/caption-writer'
     },
     {
+      id: 2,
+      name: 'Hashtag Generator',
+      icon: Hash,
+      description: 'Generate trending hashtags for any topic or industry',
+      path: '/tools/hashtag-generator'
+    },
+    {
+      id: 3,
+      name: 'Best-Time Demo',
+      icon: TrendingUp,
+      description: 'Find optimal posting times for your audience',
+      path: '/tools/best-time-demo'
+    },
+    {
       id: 4,
-      name: 'Image Resizer',
-      icon: Image,
-      description: 'Resize images for all social platforms instantly',
-      path: '/tools/image-resizer'
+      name: 'UTM Builder',
+      icon: Sparkles,
+      description: 'Create trackable campaign URLs with UTM parameters',
+      path: '/tools/utm-builder'
     },
     {
       id: 5,
-      name: 'Video Trimmer',
-      icon: Video,
-      description: 'Trim and optimize videos for social media',
-      path: '/tools/video-trimmer'
+      name: 'Hook Generator',
+      icon: MessageSquare,
+      description: 'Generate attention-grabbing hooks for your posts',
+      path: '/tools/hook-generator'
     },
     {
       id: 6,
-      name: 'Engagement Calculator',
-      icon: MessageSquare,
-      description: 'Calculate your engagement rate and benchmarks',
-      path: '/tools/engagement-calculator'
+      name: 'Post Ideas',
+      icon: Image,
+      description: 'Get endless content ideas for your brand',
+      path: '/tools/post-ideas'
     },
     {
       id: 7,
-      name: 'AI Post Generator',
-      icon: Sparkles,
-      description: 'Generate social media posts with AI in seconds',
-      path: '/tools/ai-post-generator'
+      name: 'Calendar Template',
+      icon: Video,
+      description: 'Downloadable content calendar template',
+      path: '/tools/content-calendar'
     }
   ];
 
