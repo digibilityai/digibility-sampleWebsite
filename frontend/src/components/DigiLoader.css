@@ -1,0 +1,66 @@
+.digi-loader-container {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.digi-loader-svg {
+  animation: digiLoaderScale 0.8s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate;
+}
+
+.digi-checkmark-path {
+  stroke-dasharray: 60;
+  stroke-dashoffset: 60;
+  animation: digiCheckmarkStroke 1.2s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+@keyframes digiCheckmarkStroke {
+  0% {
+    stroke-dashoffset: 60;
+  }
+  50% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -60;
+  }
+}
+
+@keyframes digiLoaderScale {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Full-screen overlay */
+.digi-loader-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(248, 250, 255, 0.95);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .digi-loader-svg,
+  .digi-checkmark-path {
+    animation: none;
+  }
+  
+  .digi-checkmark-path {
+    stroke-dashoffset: 0;
+  }
+}
