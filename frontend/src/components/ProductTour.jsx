@@ -37,7 +37,7 @@ export const ProductTour = () => {
       id: 6,
       icon: BarChart3,
       title: 'Track Performance',
-      description: 'See what's working with unified analytics across all channels.'
+      description: 'See what is working with unified analytics across all channels.'
     }
   ];
 
