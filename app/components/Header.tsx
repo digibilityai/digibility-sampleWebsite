@@ -42,24 +42,26 @@ const toolsLinks = [
       <nav className="max-w-7xl mx-auto px-8 py-4 animate-fade-in">
         <div className="flex items-center justify-between">
 
-        
+          {/* MOBILE LOGO */}
+          <Link href="/" className="lg:hidden flex items-center" data-testid="mobile-logo-link">
+            <img 
+              src="/logo-charcoal.png" 
+              alt="Digibility" 
+              className="h-8 w-auto"
+              data-testid="mobile-logo"
+            />
+          </Link>
 
 {/* DESKTOP NAV */}
 <div className="hidden lg:flex items-center justify-between w-full">
 
- <Link href="/" className="flex items-center gap-3">
-
-  {/* Blue AI Icon (replaces old gradient box) */}
-  <div className="w-10 h-10 rounded-full bg-[#1E90FF] flex items-center justify-center shadow-md">
-    <span className="text-white font-bold text-sm">AI</span>
-  </div>
-
-  {/* New Logo Text */}
-  <span className="text-2xl font-extrabold tracking-tight flex">
-    <span className="text-[#1E90FF]">dig</span>
-    <span className="text-[#4E5674]">ibility</span>
-  </span>
-
+ <Link href="/" className="flex items-center" data-testid="header-logo-link">
+  <img 
+    src="/logo-charcoal.png" 
+    alt="Digibility" 
+    className="h-10 w-auto"
+    data-testid="header-logo"
+  />
 </Link>
 
 

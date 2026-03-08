@@ -79,19 +79,12 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-6 pt-10">
 
           {/* Logo */}
-          <div className="flex items-center gap-3 animate-fade-up">
-            <div className="w-10 h-10 rounded-lg bg-white/10 backdrop-blur-md flex items-center justify-center shadow-lg border border-white/20">
-              <svg width="24" height="24" fill="none" viewBox="0 0 24 24">
-                <path
-                  d="M6 12L10 16L18 8"
-                  stroke="white"
-                  strokeWidth="2.5"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            </div>
-            <span className="text-xl font-extrabold tracking-wide">Digibility</span>
+          <div className="flex items-center animate-fade-up" data-testid="footer-logo">
+            <img 
+              src="/logo-charcoal.png" 
+              alt="Digibility" 
+              className="h-8 w-auto brightness-0 invert"
+            />
           </div>
 
           {/* Copyright */}
