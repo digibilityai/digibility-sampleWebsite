@@ -53,7 +53,7 @@ export const Footer = () => {
             <div key={section.title}>
               <h3 
                 className="text-sm font-bold mb-4 text-white"
-                style={{ fontFamily: 'Unbounded, sans-serif' }}
+                style={{ fontFamily: 'Space Grotesk, sans-serif' }}
               >
                 {section.title}
               </h3>
@@ -82,7 +82,7 @@ export const Footer = () => {
                 <path d="M6 12L10 16L18 8" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </div>
-            <span className="text-xl font-bold" style={{ fontFamily: 'Unbounded, sans-serif' }}>
+            <span className="text-xl font-bold" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Digibility
             </span>
           </div>

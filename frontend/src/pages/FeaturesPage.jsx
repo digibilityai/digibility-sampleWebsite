@@ -68,7 +68,7 @@ export const FeaturesPage = () => {
             <div className="max-w-4xl mx-auto text-center">
               <h1 
                 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 text-[#4E5674]"
-                style={{ fontFamily: 'Unbounded, sans-serif' }}
+                style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                 data-testid="features-heading"
               >
                 Plan. Create. Schedule.{' '}
@@ -84,10 +84,10 @@ export const FeaturesPage = () => {
         {/* Overview Story */}
         <section className="py-16 bg-gradient-to-br from-[#6D5CEB]/10 to-[#2DA4EF]/10" data-testid="overview-story">
           <div className="max-w-4xl mx-auto px-6 text-center">
-            <p className="text-2xl sm:text-3xl font-bold text-[#4E5674]" style={{ fontFamily: 'Unbounded, sans-serif' }}>
+            <p className="text-2xl sm:text-3xl font-bold text-[#4E5674]" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Marketing eats your week…
             </p>
-            <p className="text-2xl sm:text-3xl font-bold gradient-text mt-2" style={{ fontFamily: 'Unbounded, sans-serif' }}>
+            <p className="text-2xl sm:text-3xl font-bold gradient-text mt-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Digibility gives it back.
             </p>
           </div>
@@ -115,7 +115,7 @@ export const FeaturesPage = () => {
                         <div className="flex-1">
                           <h3 
                             className="text-2xl font-bold mb-2 text-[#4E5674]"
-                            style={{ fontFamily: 'Unbounded, sans-serif' }}
+                            style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                           >
                             {feature.title}
                           </h3>
@@ -144,7 +144,7 @@ export const FeaturesPage = () => {
                     </div>
                     <h3 
                       className="text-xl font-bold mb-3 text-[#4E5674]"
-                      style={{ fontFamily: 'Unbounded, sans-serif' }}
+                      style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                     >
                       What's Next?
                     </h3>
@@ -172,7 +172,7 @@ export const FeaturesPage = () => {
           <div className="max-w-4xl mx-auto px-6 text-center">
             <h3 
               className="text-3xl sm:text-4xl font-bold mb-6"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               Ready to Get Your Time Back?
             </h3>

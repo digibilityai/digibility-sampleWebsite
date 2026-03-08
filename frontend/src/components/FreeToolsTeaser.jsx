@@ -61,7 +61,7 @@ export const FreeToolsTeaser = () => {
         <div className="text-center mb-16">
           <h2 
             className="text-3xl sm:text-4xl font-bold mb-4 text-[#4E5674]"
-            style={{ fontFamily: 'Unbounded, sans-serif' }}
+            style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             data-testid="tools-heading"
           >
             Free Marketing Tools
@@ -84,7 +84,7 @@ export const FreeToolsTeaser = () => {
                 <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#6D5CEB] to-[#2DA4EF] flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                   <IconComponent className="w-6 h-6 text-white" aria-hidden="true" />
                 </div>
-                <h3 className="text-lg font-bold mb-2 text-[#4E5674]" style={{ fontFamily: 'Unbounded, sans-serif' }}>
+                <h3 className="text-lg font-bold mb-2 text-[#4E5674]" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                   {tool.name}
                 </h3>
                 <p className="text-sm text-[#64748b]">

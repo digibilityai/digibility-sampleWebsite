@@ -11,7 +11,7 @@ export const LegalPage = ({ title, content }) => {
         <div className="max-w-4xl mx-auto px-6">
           <h1 
             className="text-3xl sm:text-4xl font-bold mb-8 text-[#4E5674]"
-            style={{ fontFamily: 'Unbounded, sans-serif' }}
+            style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             data-testid="legal-page-title"
           >
             {title}

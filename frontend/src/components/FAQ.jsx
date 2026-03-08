@@ -22,7 +22,7 @@ export const FAQ = () => {
         <div className="text-center mb-16">
           <h2 
             className="text-3xl sm:text-4xl font-bold mb-4 text-[#4E5674]"
-            style={{ fontFamily: 'Unbounded, sans-serif' }}
+            style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             data-testid="faq-heading"
           >
             Frequently Asked Questions

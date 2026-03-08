@@ -75,7 +75,7 @@ export const GatingForm = ({ onSubmit, toolName }) => {
   return (
     <form onSubmit={handleSubmit} className="max-w-md mx-auto" data-testid="gating-form">
       <div className="bg-white rounded-2xl p-8 shadow-lg">
-        <h3 className="text-2xl font-bold mb-2 text-[#4E5674]" style={{ fontFamily: 'Unbounded, sans-serif' }}>
+        <h3 className="text-2xl font-bold mb-2 text-[#4E5674]" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
           Access {toolName}
         </h3>
         <p className="text-sm text-[#64748b] mb-6">

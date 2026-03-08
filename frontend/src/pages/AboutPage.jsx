@@ -65,7 +65,7 @@ export const AboutPage = () => {
             <div className="max-w-4xl mx-auto text-center">
               <h1 
                 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 text-[#4E5674]"
-                style={{ fontFamily: 'Unbounded, sans-serif' }}
+                style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                 data-testid="about-heading"
               >
                 Built to power{' '}
@@ -83,7 +83,7 @@ export const AboutPage = () => {
           <div className="max-w-4xl mx-auto px-6">
             <h2 
               className="text-3xl sm:text-4xl font-bold mb-8 text-center text-[#4E5674]"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               Our Story
             </h2>
@@ -116,7 +116,7 @@ export const AboutPage = () => {
           <div className="max-w-7xl mx-auto px-6">
             <h2 
               className="text-3xl sm:text-4xl font-bold mb-12 text-center text-[#4E5674]"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               Who We Serve
             </h2>
@@ -135,7 +135,7 @@ export const AboutPage = () => {
                     </div>
                     <h3 
                       className="text-xl font-bold mb-3 text-[#4E5674]"
-                      style={{ fontFamily: 'Unbounded, sans-serif' }}
+                      style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                     >
                       {item.title}
                     </h3>
@@ -154,7 +154,7 @@ export const AboutPage = () => {
           <div className="max-w-4xl mx-auto px-6">
             <h2 
               className="text-3xl sm:text-4xl font-bold mb-12 text-center text-[#4E5674]"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               Why We Built Digibility
             </h2>
@@ -163,7 +163,7 @@ export const AboutPage = () => {
               <div className="bg-white rounded-2xl p-8">
                 <h3 
                   className="text-2xl font-bold mb-4 text-[#4E5674]"
-                  style={{ fontFamily: 'Unbounded, sans-serif' }}
+                  style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                 >
                   The Problem
                 </h3>
@@ -176,7 +176,7 @@ export const AboutPage = () => {
               <div className="bg-white rounded-2xl p-8">
                 <h3 
                   className="text-2xl font-bold mb-4 text-[#4E5674]"
-                  style={{ fontFamily: 'Unbounded, sans-serif' }}
+                  style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                 >
                   Our Mission
                 </h3>
@@ -189,7 +189,7 @@ export const AboutPage = () => {
               <div className="bg-white rounded-2xl p-8">
                 <h3 
                   className="text-2xl font-bold mb-4 text-[#4E5674]"
-                  style={{ fontFamily: 'Unbounded, sans-serif' }}
+                  style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                 >
                   What Drives Us
                 </h3>
@@ -208,7 +208,7 @@ export const AboutPage = () => {
           <div className="max-w-5xl mx-auto px-6">
             <h2 
               className="text-3xl sm:text-4xl font-bold mb-12 text-center text-[#4E5674]"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               Meet the Team
             </h2>
@@ -225,7 +225,7 @@ export const AboutPage = () => {
                   </div>
                   <h3 
                     className="text-lg font-bold mb-1 text-[#4E5674]"
-                    style={{ fontFamily: 'Unbounded, sans-serif' }}
+                    style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                   >
                     {member.name}
                   </h3>
@@ -246,7 +246,7 @@ export const AboutPage = () => {
           <div className="max-w-4xl mx-auto px-6">
             <h2 
               className="text-3xl sm:text-4xl font-bold mb-12 text-center text-[#4E5674]"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               What We Stand For
             </h2>
@@ -260,7 +260,7 @@ export const AboutPage = () => {
                 >
                   <h3 
                     className="text-lg font-bold mb-2 text-[#4E5674]"
-                    style={{ fontFamily: 'Unbounded, sans-serif' }}
+                    style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                   >
                     {value.title}
                   </h3>
@@ -278,7 +278,7 @@ export const AboutPage = () => {
           <div className="max-w-4xl mx-auto px-6 text-center">
             <h3 
               className="text-3xl sm:text-4xl font-bold mb-6"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               Join Thousands of Teams Growing with Digibility
             </h3>

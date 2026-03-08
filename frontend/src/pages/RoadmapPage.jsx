@@ -90,7 +90,7 @@ export const RoadmapPage = () => {
           <div className="text-center mb-16">
             <h1 
               className="text-4xl sm:text-5xl font-bold mb-6 text-[#4E5674]"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
               data-testid="roadmap-heading"
             >
               What's Next
@@ -156,7 +156,7 @@ export const RoadmapPage = () => {
                     
                     <h3 
                       className="text-2xl font-bold text-[#4E5674] mb-4"
-                      style={{ fontFamily: 'Unbounded, sans-serif' }}
+                      style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                     >
                       {item.title}
                     </h3>
@@ -179,7 +179,7 @@ export const RoadmapPage = () => {
           <div className="bg-white rounded-2xl p-8 shadow-md mb-16">
             <h3 
               className="text-xl font-bold mb-4 text-[#4E5674]"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               Also in 2026
             </h3>
@@ -200,7 +200,7 @@ export const RoadmapPage = () => {
           <div className="bg-gradient-to-br from-[#6D5CEB] to-[#2DA4EF] rounded-2xl p-8 text-center text-white">
             <h3 
               className="text-2xl font-bold mb-3"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               Stay in the Loop
             </h3>
@@ -241,7 +241,7 @@ export const RoadmapPage = () => {
               <>
                 <h3 
                   className="text-2xl font-bold mb-3 text-[#4E5674]"
-                  style={{ fontFamily: 'Unbounded, sans-serif' }}
+                  style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                 >
                   Get Roadmap Updates
                 </h3>
@@ -280,7 +280,7 @@ export const RoadmapPage = () => {
                 </div>
                 <h3 
                   className="text-xl font-bold mb-2 text-[#4E5674]"
-                  style={{ fontFamily: 'Unbounded, sans-serif' }}
+                  style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                 >
                   You're subscribed!
                 </h3>

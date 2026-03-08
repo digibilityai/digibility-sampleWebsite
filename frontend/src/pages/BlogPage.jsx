@@ -105,7 +105,7 @@ export const BlogPage = () => {
           <div className="max-w-7xl mx-auto px-6">
             <h1 
               className="text-4xl sm:text-5xl font-bold mb-4 text-[#4E5674]"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
               data-testid="blog-heading"
             >
               Blog
@@ -165,7 +165,7 @@ export const BlogPage = () => {
                           </div>
                           <h2 
                             className="text-xl sm:text-2xl font-bold mb-3 text-[#4E5674]"
-                            style={{ fontFamily: 'Unbounded, sans-serif' }}
+                            style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                           >
                             {post.title}
                           </h2>
@@ -205,7 +205,7 @@ export const BlogPage = () => {
                   >
                     <h3 
                       className="text-xl font-bold mb-3 text-[#4E5674]"
-                      style={{ fontFamily: 'Unbounded, sans-serif' }}
+                      style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                     >
                       Stay Updated
                     </h3>

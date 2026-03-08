@@ -63,7 +63,7 @@ export const PostIdeasFromURLTool = () => {
             <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#6D5CEB] to-[#2DA4EF] flex items-center justify-center mx-auto mb-6">
               <Globe className="w-8 h-8 text-white" />
             </div>
-            <h1 className="text-3xl sm:text-4xl font-bold mb-4 text-[#4E5674]" style={{ fontFamily: 'Unbounded, sans-serif' }}>
+            <h1 className="text-3xl sm:text-4xl font-bold mb-4 text-[#4E5674]" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Post Ideas from URL
             </h1>
             <p className="text-base sm:text-lg text-[#64748b]">
@@ -111,7 +111,7 @@ export const PostIdeasFromURLTool = () => {
                             {index + 1}
                           </div>
                           <div className="flex-1">
-                            <h4 className="text-lg font-bold text-[#4E5674] mb-2" style={{ fontFamily: 'Unbounded, sans-serif' }}>
+                            <h4 className="text-lg font-bold text-[#4E5674] mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                               {idea.title}
                             </h4>
                             <p className="text-sm text-[#64748b] leading-relaxed">

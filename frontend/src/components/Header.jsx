@@ -50,7 +50,7 @@ export const Header = () => {
                 <path d="M6 12L10 16L18 8" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </div>
-            <span className="text-xl font-bold text-[#4E5674]" style={{ fontFamily: 'Unbounded, sans-serif' }}>
+            <span className="text-xl font-bold text-[#4E5674]" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Digibility
             </span>
           </Link>

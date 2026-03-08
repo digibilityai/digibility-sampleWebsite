@@ -130,7 +130,7 @@ export const ContactPage = () => {
               </div>
               <h2 
                 className="text-3xl font-bold mb-4 text-[#4E5674]"
-                style={{ fontFamily: 'Unbounded, sans-serif' }}
+                style={{ fontFamily: 'Space Grotesk, sans-serif' }}
               >
                 Thank You!
               </h2>
@@ -169,7 +169,7 @@ export const ContactPage = () => {
           <div className="max-w-4xl mx-auto px-6">
             <h1 
               className="text-4xl sm:text-5xl font-bold mb-4 text-[#4E5674]"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
               data-testid="contact-heading"
             >
               Get in Touch

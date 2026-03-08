@@ -70,7 +70,7 @@ export const CaptionGeneratorTool = () => {
             <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#6D5CEB] to-[#2DA4EF] flex items-center justify-center mx-auto mb-6">
               <FileText className="w-8 h-8 text-white" />
             </div>
-            <h1 className="text-3xl sm:text-4xl font-bold mb-4 text-[#4E5674]" style={{ fontFamily: 'Unbounded, sans-serif' }}>
+            <h1 className="text-3xl sm:text-4xl font-bold mb-4 text-[#4E5674]" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Caption Generator
             </h1>
             <p className="text-base sm:text-lg text-[#64748b]">

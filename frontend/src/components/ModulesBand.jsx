@@ -43,7 +43,7 @@ export const ModulesBand = () => {
         <div className="text-center mb-16">
           <h2 
             className="text-3xl sm:text-4xl font-bold mb-4 text-[#4E5674]"
-            style={{ fontFamily: 'Unbounded, sans-serif' }}
+            style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             data-testid="modules-heading"
           >
             One Platform, Multiple Channels
@@ -72,7 +72,7 @@ export const ModulesBand = () => {
                     </span>
                   )}
                 </div>
-                <h3 className="text-xl font-bold mb-2 text-[#4E5674]" style={{ fontFamily: 'Unbounded, sans-serif' }}>
+                <h3 className="text-xl font-bold mb-2 text-[#4E5674]" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                   {module.title}
                 </h3>
                 <p className="text-sm text-[#64748b]">

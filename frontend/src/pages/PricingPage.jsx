@@ -111,7 +111,7 @@ export const PricingPage = () => {
             <div className="max-w-4xl mx-auto text-center">
               <h1 
                 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 text-[#4E5674]"
-                style={{ fontFamily: 'Unbounded, sans-serif' }}
+                style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                 data-testid="pricing-heading"
               >
                 Plans that scale with{' '}
@@ -147,7 +147,7 @@ export const PricingPage = () => {
                   <div className="mb-6">
                     <h3 
                       className="text-2xl font-bold mb-2 text-[#4E5674]"
-                      style={{ fontFamily: 'Unbounded, sans-serif' }}
+                      style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                     >
                       {tier.name}
                     </h3>
@@ -199,7 +199,7 @@ export const PricingPage = () => {
                 <div>
                   <h3 
                     className="text-lg font-bold mb-2 text-[#4E5674]"
-                    style={{ fontFamily: 'Unbounded, sans-serif' }}
+                    style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                   >
                     14-Day Free Trial Includes
                   </h3>
@@ -228,7 +228,7 @@ export const PricingPage = () => {
               <div className="bg-white rounded-2xl p-8 shadow-lg">
                 <h3 
                   className="text-2xl font-bold mb-6 text-[#4E5674]"
-                  style={{ fontFamily: 'Unbounded, sans-serif' }}
+                  style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                 >
                   Credit System Explained
                 </h3>
@@ -289,7 +289,7 @@ export const PricingPage = () => {
           <div className="max-w-4xl mx-auto px-6">
             <h3 
               className="text-3xl font-bold mb-8 text-center text-[#4E5674]"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               Billing & Plans FAQ
             </h3>
@@ -319,7 +319,7 @@ export const PricingPage = () => {
           <div className="max-w-4xl mx-auto px-6 text-center">
             <h3 
               className="text-3xl sm:text-4xl font-bold mb-6"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               Start Your Free Trial Today
             </h3>

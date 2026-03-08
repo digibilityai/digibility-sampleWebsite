@@ -7,7 +7,7 @@ export const FinalCTA = () => {
       <div className="max-w-4xl mx-auto px-6 text-center">
         <h3 
           className="text-3xl sm:text-4xl font-bold mb-6"
-          style={{ fontFamily: 'Unbounded, sans-serif' }}
+          style={{ fontFamily: 'Space Grotesk, sans-serif' }}
           data-testid="final-cta-heading"
         >
           Ready to See It Work?

@@ -8,6 +8,7 @@ import { AboutPage } from "@/pages/AboutPage";
 import { FAQPage } from "@/pages/FAQPage";
 import { BlogPage } from "@/pages/BlogPage";
 import { ContactPage } from "@/pages/ContactPage";
+import { ComparisonPage } from "@/pages/ComparisonPage";
 
 // New Functional Tools
 import { CaptionGeneratorTool } from "@/pages/tools/CaptionGeneratorTool";
@@ -53,6 +54,7 @@ function App() {
         <Route path="/faq" element={<FAQPage />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/contact" element={<ContactPage />} />
+        <Route path="/comparison" element={<ComparisonPage />} />
         
         {/* Functional Free Tools */}
         <Route path="/tools/caption-generator" element={<CaptionGeneratorTool />} />

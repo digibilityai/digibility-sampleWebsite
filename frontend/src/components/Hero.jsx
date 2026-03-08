@@ -15,7 +15,7 @@ export const Hero = () => {
           
           <h1 
             className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight"
-            style={{ fontFamily: 'Unbounded, sans-serif' }}
+            style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             data-testid="hero-heading"
           >
             Automate your marketing.{' '}

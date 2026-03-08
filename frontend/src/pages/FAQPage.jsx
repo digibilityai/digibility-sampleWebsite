@@ -142,7 +142,7 @@ export const FAQPage = () => {
             <div className="max-w-4xl mx-auto text-center">
               <h1 
                 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 text-[#4E5674]"
-                style={{ fontFamily: 'Unbounded, sans-serif' }}
+                style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                 data-testid="faq-heading"
               >
                 Clear answers for{' '}
@@ -163,7 +163,7 @@ export const FAQPage = () => {
                 <div key={key} data-testid={`faq-category-${key}`}>
                   <h2 
                     className="text-2xl sm:text-3xl font-bold mb-6 text-[#4E5674]"
-                    style={{ fontFamily: 'Unbounded, sans-serif' }}
+                    style={{ fontFamily: 'Space Grotesk, sans-serif' }}
                   >
                     {category.title}
                   </h2>
@@ -197,7 +197,7 @@ export const FAQPage = () => {
             <div className="bg-[#F8FAFF] rounded-2xl p-8 border-2 border-[#6D5CEB]/20">
               <h3 
                 className="text-xl font-bold mb-4 text-[#4E5674]"
-                style={{ fontFamily: 'Unbounded, sans-serif' }}
+                style={{ fontFamily: 'Space Grotesk, sans-serif' }}
               >
                 Legal & Compliance
               </h3>
@@ -255,7 +255,7 @@ export const FAQPage = () => {
           <div className="max-w-4xl mx-auto px-6 text-center">
             <h3 
               className="text-3xl sm:text-4xl font-bold mb-6"
-              style={{ fontFamily: 'Unbounded, sans-serif' }}
+              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
               Still Have Questions?
             </h3>

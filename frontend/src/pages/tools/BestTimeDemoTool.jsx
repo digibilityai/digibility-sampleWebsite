@@ -55,7 +55,7 @@ export const BestTimeDemoTool = () => {
             <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#6D5CEB] to-[#2DA4EF] flex items-center justify-center mx-auto mb-6">
               <Clock className="w-8 h-8 text-white" />
             </div>
-            <h1 className="text-3xl sm:text-4xl font-bold mb-4 text-[#4E5674]" style={{ fontFamily: 'Unbounded, sans-serif' }}>
+            <h1 className="text-3xl sm:text-4xl font-bold mb-4 text-[#4E5674]" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Best Time Demo
             </h1>
             <p className="text-base sm:text-lg text-[#64748b]">
@@ -106,7 +106,7 @@ export const BestTimeDemoTool = () => {
                         <div key={index} className="p-6 bg-[#F8FAFF] rounded-xl border-2 border-[#6D5CEB]/20">
                           <div className="flex justify-between items-start mb-3">
                             <div>
-                              <div className="text-xl font-bold text-[#4E5674]" style={{ fontFamily: 'Unbounded, sans-serif' }}>
+                              <div className="text-xl font-bold text-[#4E5674]" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                                 #{index + 1} Best Time
                               </div>
                               <div className="text-sm text-[#64748b] mt-1">
